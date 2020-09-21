@@ -4,3 +4,9 @@ Today we had a zoom meeting to create our vision statement and refine our produc
 **Sep 17th, 2020**
 Did some personal research on RF Direction of Arrival systems. Dug deeper into Doppler Switching Capabilities and implementation and developing approach/code. Had a Zoom session with Professor Liu on the project and its progress.
 
+**Sep 18th, 2020**
+Had team meeting via zoom. Discussed the system type and approach to be used for the project. Discussed finding COTS.
+
+**Sep 20th, 2020**
+Spent time looking for parts to put on order and begin the hardware building process. Parts that are being considered consist of Hack Rf One (SDR), Mini Circuits RF Amplifier, Jetson Nano Computer and 4 small 5 GHz antennas. The switching device for the antennas is still a bit unclear and needs more knowledge gathered. All desired parts can be easily found at online distributors like Amazon, Digi-Key, Mouser and Allied.  
+
