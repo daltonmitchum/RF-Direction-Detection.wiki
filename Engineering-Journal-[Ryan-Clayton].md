@@ -10,3 +10,8 @@ Had team meeting via zoom. Discussed the system type and approach to be used for
 **Sep 20th, 2020**
 Spent time looking for parts to put on order and begin the hardware building process. Parts that are being considered consist of Hack Rf One (SDR), Mini Circuits RF Amplifier, Jetson Nano Computer and 4 small 5 GHz antennas. The switching device for the antennas is still a bit unclear and needs more knowledge gathered. All desired parts can be easily found at online distributors like Amazon, Digi-Key, Mouser and Allied.  
 
+**Sep 22nd, 2020**
+Had Zoom Meeting with Professor Rojas to discuss the final design of the project and evaluate the parts list. 
+
+**Sep 23rd, 2020**
+Worked on finalizing the parts list to send to Professor Rojas to order hardware. 
