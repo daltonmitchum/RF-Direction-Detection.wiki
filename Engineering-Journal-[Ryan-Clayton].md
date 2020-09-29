@@ -15,3 +15,6 @@ Had Zoom Meeting with Professor Rojas to discuss the final design of the project
 
 **Sep 23rd, 2020**
 Worked on finalizing the parts list to send to Professor Rojas to order hardware. 
+
+**Sep 28th, 2020**
+Had team meeting covering the parts that are on order and currently in route to us. Discussed the antenna array and the possible design as well as draw a couple of mock ups. 
