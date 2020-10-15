@@ -20,7 +20,13 @@ Worked on finalizing the parts list to send to Professor Rojas to order hardware
 Had team meeting covering the parts that are on order and currently in route to us. Discussed the antenna array and the possible design as well as draw a couple of mock ups. 
 
 **Sep 30th, 2020**
-Had meeting with product owner to discuss status of the parts and moving on towards design and physical implementation of the project. Worked on initial build of the System Design Document. This included title page, basic glossary layout and recently acquired and drafted design figures for various pieces of the project.  
+Had meeting with product owner to discuss status of the parts and moving on towards design and physical implementation of the project. Worked on initial build of the System Design Document. This included title page, basic glossary layout and recently acquired and drafted design figures for various pieces of the project. 
+
+**Oct 6th, 2020**
+Retrieved parts from product owner as well as had meeting about ordering keys for lab to have space to conduct build of product. 
 
 **Oct 10th, 2020**
 Researched and looked into antenna parameters and characteristics and the effects those characteristics might have on the final product.
+
+**Oct 14, 2020**
+Had a meeting with product owner to update them on progress and current trajectory. 
