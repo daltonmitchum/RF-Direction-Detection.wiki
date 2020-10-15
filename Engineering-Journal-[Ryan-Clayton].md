@@ -21,3 +21,6 @@ Had team meeting covering the parts that are on order and currently in route to 
 
 **Sep 30th, 2020**
 Had meeting with product owner to discuss status of the parts and moving on towards design and physical implementation of the project. Worked on initial build of the System Design Document. This included title page, basic glossary layout and recently acquired and drafted design figures for various pieces of the project.  
+
+**Oct 10th, 2020**
+Researched and looked into antenna parameters and characteristics and the effects those characteristics might have on the final product.
