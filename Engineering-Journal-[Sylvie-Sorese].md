@@ -24,4 +24,4 @@
 
 10/20 – Circuit  switching functional diagram 
 
-10/21 - 
+10/21 - Worked with Ryan on PCB design and circuit layout using ADS 
