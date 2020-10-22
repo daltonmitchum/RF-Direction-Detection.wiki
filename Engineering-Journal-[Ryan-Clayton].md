@@ -28,14 +28,14 @@ Retrieved parts from product owner as well as had meeting about ordering keys fo
 **Oct 10th, 2020**
 Researched and looked into antenna parameters and characteristics and the effects those characteristics might have on the final product.
 
-**Oct 14, 2020**
+**Oct 14th, 2020**
 Had a meeting with product owner to update them on progress and current trajectory. 
 
-**Oct 16, 2020**
+**Oct 16th, 2020**
 Built a model in HFSS of the 5G monopole antenna that will used in the 3-D antenna build. In addition, simulated antenna in free space and got an even dispersion of gain surrounding the antenna, to include zero gain at the poles.
 
-**Oct 19, 2020**
+**Oct 19th, 2020**
 Built an HFSS model of one of the 8 3-D corners that will be used in the physical antenna build. Simulated the antenna and received an acceptable gain plot showing only one gain peak from the antenna being used.
 
-**Oct 21, 2020**
+**Oct 21st, 2020**
 Worked with Sylvie on the ADS layout and simulation for the PCB boards needed to switch the antennas. Hopes are to have them in production next week.
