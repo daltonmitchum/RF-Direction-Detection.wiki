@@ -16,9 +16,9 @@
 
 10/01 – Finalize SDS V1 document
 
-10/08 – PCB research
+10/08 – PCB design/layout research
 
-10/13 – Research/obtained S-Parameters for the two switches being used
+10/13 – Research/obtained S-Parameters for the two switches being used to be able to simulate/use them in the ADS design
 
 10/14 – Meeting with Dr. Rojas 
 
