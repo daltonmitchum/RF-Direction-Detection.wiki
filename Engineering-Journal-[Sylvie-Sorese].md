@@ -4,7 +4,7 @@
 * Schedule weekly meeting time with Dr. Rojas
 
 9/16
-* Research previous project examples
+* Researched previous DoA project examples provided by Dr. Rojas
 
 9/18
 * Team meeting with Dalton and Ryan
@@ -12,13 +12,13 @@
 * Discuss system design approach 
 
 9/21
-* Research and select project components
+* Research and select project components (parts list)
 * Create budget
 * Determine what signal to detect 
 
 9/22
 * Meeting with Dr. Rojas
-* discuss design and parts list
+* Discussed design approach and parts list
 
 9/23
 * Finalize parts list
@@ -28,7 +28,7 @@
 * Team meeting to discuss overall composition of our design (breakdown of parts, etc)
 
 9/30
-* Work on SDS V1 document
+* Worked on SDS V1 document
 
 10/01
 * Finalize SDS V1 document
