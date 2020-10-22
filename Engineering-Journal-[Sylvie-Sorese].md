@@ -1,6 +1,6 @@
 9/14 – Created product vision statement, refined product backlog, schedule meeting with Dr. Rojas
 
-9/16 – Research
+9/16 – Research previous project examples
 
 9/18 – Team meeting, review previous DoA systems, discuss system approach 
 
