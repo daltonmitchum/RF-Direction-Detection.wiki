@@ -28,6 +28,8 @@
 
 9/24/20 - Meeting: Working and discussing with team on SRS
 
+9/25/20 - Finished and sent Dr. Rojas component list.
+
 9/28/20 - Reviewing and researching GNU radio
 
 9/30/20 - Begun working on SDS
