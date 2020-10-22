@@ -8,7 +8,7 @@
 
 9/7/20 - started second scrum training by GoSkills. Begun reviewing materials given by Dr. Rojas.
 
-9/8/20 - Completed second scrum training by GoSkills. Acquired tutorials on GNU radio from Justin.
+9/8/20 - Completed second scrum training by GoSkills. 
 
 9/9/20 - Started third scrum training by GoSkills. 
 
@@ -24,15 +24,25 @@
 
 9/22/20 - Begun working on SRS
 
-9/23/20 - Meeting: Finalizing component list with Dr. Rojas. Continued working on SRS
+9/23/20 - Meeting: Finalizing component list with Dr. Rojas. Continued working on SRS. Reviewed and researched GNU radio
 
 9/24/20 - Meeting: Working and discussing with team on SRS
+
+9/28/20 - Reviewing and researching GNU radio
 
 9/30/20 - Begun working on SDS
 
 10/1/20 - Meeting: Worked with team on SDS
 
+10/4/20 - Playing with some Youtube tutorials on GNU radio
 
+10/8/20 - Acquired tutorials on GNU radio from Justin.
+
+10/9/20 through 10/19/20 - absent
+
+10/21/20 - Reviewing Tutorials on GNU radio from Justin
+
+10/22/20 - Starting Tutorials on GNU radio from Justin
 
 
 
