@@ -55,3 +55,6 @@
 - Worked with Sylvie on the ADS layout and simulation for the PCB boards needed to switch the antennas. 
 - Was able to design Transmission Lines resulting in minimal to no loss.
 - Hopes are to have them in production next week.
+
+**Oct 22nd, 2020**
+- Had class meeting to discuss engineering notebooks.
