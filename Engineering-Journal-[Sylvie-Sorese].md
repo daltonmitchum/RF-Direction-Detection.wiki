@@ -40,10 +40,11 @@
 * Research/obtained S-Parameters for the two switches being used to be able to simulate/use them in the ADS design
 
 10/14
-* Meeting with Dr. Rojas 
+* Meeting with Dr. Rojas
+* Discussed the next steps to keep the team on track
 
 10/20
 * Created high-level circuit  switching functional diagram 
 
 10/21
-* Worked with Ryan on PCB design and circuit layout using ADS 
+* Began PCB design and circuit layout for SP2T RF Switch using ADS
