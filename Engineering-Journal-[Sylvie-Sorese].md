@@ -7,7 +7,7 @@
 * Researched previous DoA project examples provided by Dr. Rojas
 
 9/18
-* Team meeting with Dalton and Ryan
+* Team meeting with Dalton and Ryan (virtual)
 * Review previous DoA systems
 * Discuss system design approach 
 
@@ -47,4 +47,5 @@
 * Created high-level circuit  switching functional diagram 
 
 10/21
+* In person meeting with Ryan
 * Began PCB design and circuit layout for SP2T RF Switch using ADS
