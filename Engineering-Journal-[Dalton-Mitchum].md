@@ -46,5 +46,6 @@
 
 10/22/20 - Starting Tutorials on GNU radio from Justin
 
+10/26/20 - GNU radio tutorials from Justin
 
-
+10/27/20 - Meeting with Ryan, Worked on SRS
