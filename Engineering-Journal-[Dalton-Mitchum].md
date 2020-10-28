@@ -48,4 +48,7 @@
 
 10/26/20 - GNU radio tutorials from Justin
 
-10/27/20 - Meeting with Ryan, Worked on SRS
+10/27/20 - In person meeting with Ryan and Sylvie, Worked on SRS V2
+
+10/28/20 - Worked on SRS V2, Meeting with Dr. Rojas, Finished up most of the GNU Radio tutorials from Justin
+
