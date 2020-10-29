@@ -58,3 +58,15 @@
 
 **Oct 22nd, 2020**
 - Had class meeting to discuss engineering notebooks.
+
+**Oct 23rd, 2020**
+- Found copper plates online suitable to construct the physical antenna.
+- Professor Rojas put copper material on order.
+
+**Oct 27th, 2020**
+- Received copper sheets purchased to build antenna.
+- Began and finished the building of the physical antenna with copper material.
+
+**Oct 28th, 2020**
+- Worked on studying AutoCad Eagle to attempt a build of the PCB boards that can be printed. 
+- Ran S-Parameter measurements on the antenna to ensure good isolation of antennas.
