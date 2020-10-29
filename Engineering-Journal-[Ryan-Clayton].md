@@ -68,5 +68,9 @@
 - Began and finished the building of the physical antenna with copper material.
 
 **Oct 28th, 2020**
+- Had meeting with Professor Rojas to update on the product.
 - Worked on studying AutoCad Eagle to attempt a build of the PCB boards that can be printed. 
 - Ran S-Parameter measurements on the antenna to ensure good isolation of antennas.
+
+**Oct 29th, 2020**
+- Presented Sprint 2 Demo
