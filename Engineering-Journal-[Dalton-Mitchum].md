@@ -52,4 +52,8 @@
 
 10/28/20 - Worked on SRS V2, Meeting with Dr. Rojas, Finished up most of the GNU Radio tutorials from Justin
 
+10/29/20 - Worked on SRS V2, Sprint Demo, setup a meeting with Daniel Sommers to go over SDR and how to start the programming and integration of my subsystem into the main system the beginning of next week, reviewing Linux commands, and starting to research FM modulation and demodulation
+
+ 
+
 
