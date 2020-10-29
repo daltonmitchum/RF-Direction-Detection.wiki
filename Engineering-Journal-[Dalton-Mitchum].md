@@ -6,17 +6,21 @@
 
 9/6/20 - Created initial product backlog list
 
-9/7/20 - started second scrum training by GoSkills. Begun reviewing materials given by Dr. Rojas.
+9/7/20 - started second scrum training by GoSkills. 
+       - Begun reviewing materials given by Dr. Rojas.
 
 9/8/20 - Completed second scrum training by GoSkills. 
 
 9/9/20 - Started third scrum training by GoSkills. 
 
-9/10/20 - Completed third scrum training by GoSkills. Reviewed materials from Dr. Rojas.
+9/10/20 - Completed third scrum training by GoSkills. 
+        - Reviewed materials from Dr. Rojas.
 
 9/13/20 - Attended/viewed Webinar on DoA provided by Dr. Rojas.
 
-9/14/20 - Created product vision statement, refined PBC, set up meetings with Dr. Rojas
+9/14/20 - Created product vision statement, 
+        - refined PBL
+        - set up meetings with Dr. Rojas
 
 9/18/20 - Meeting: Finished reviewing of previous work DoA systems
 
@@ -24,7 +28,9 @@
 
 9/22/20 - Begun working on SRS
 
-9/23/20 - Meeting: Finalizing component list with Dr. Rojas. Continued working on SRS. Reviewed and researched GNU radio
+9/23/20 - Meeting: Finalizing component list with Dr. Rojas. 
+        - Continued working on SRS. 
+        - Reviewed and researched GNU radio
 
 9/24/20 - Meeting: Working and discussing with team on SRS
 
@@ -48,11 +54,19 @@
 
 10/26/20 - GNU radio tutorials from Justin
 
-10/27/20 - In person meeting with Ryan and Sylvie, Worked on SRS V2
+10/27/20 - In person meeting with Ryan and Sylvie 
+         - Worked on SRS V2
 
-10/28/20 - Worked on SRS V2, Meeting with Dr. Rojas, Finished up most of the GNU Radio tutorials from Justin
+10/28/20 - Worked on SRS V2, 
+         - Meeting with Dr. Rojas
+         - Finished up most of the GNU Radio tutorials from Justin
 
-10/29/20 - Worked on SRS V2, Sprint Demo, setup a meeting with Daniel Sommers to go over SDR and how to start the programming and integration of my subsystem into the main system the beginning of next week, reviewing Linux commands, and starting to research FM modulation and demodulation
+10/29/20 - Worked on SRS V2
+         - Sprint Demo
+         - setup a meeting with Daniel Sommers to go over SDR and how to start the programming and integration of my subsystem into the main system the 
+           beginning of next week
+         - reviewing Linux commands
+         - starting to research FM modulation and demodulation
 
  
 
