@@ -58,4 +58,7 @@
 * Meeting with Dr. Rojas 
 
 10/29
-* Sprint 2 demo 
+* Sprint 2 demo
+
+11/3
+* Watch EAGLE tutorials to aid with creating PCB layout 
