@@ -74,3 +74,9 @@
 
 **Oct 29th, 2020**
 - Presented Sprint 2 Demo
+
+**Nov 2nd, 2020**
+- Met with Justin in the MicaPlex RF Lab to discuss simulating the antenna in the RF chamber.
+- Found that the mount would not be able to support the DOA antenna. 
+- Designed a 3D Model in Catia V5 that can be printed to support the antenna mounting in the RF chamber.
+- Sent the mount design to Justin at the MicaPlex to be 3D Printed.
