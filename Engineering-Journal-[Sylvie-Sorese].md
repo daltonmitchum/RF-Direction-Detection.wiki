@@ -49,3 +49,13 @@
 10/21
 * In person meeting with Ryan
 * Began PCB design and circuit layout for SP2T RF Switch using ADS
+
+10/27
+* Begin making edits to the SDS document
+* Create PCB diagram to include in SDS document
+
+10/28
+* Meeting with Dr. Rojas 
+
+10/29
+* Sprint 2 demo 
