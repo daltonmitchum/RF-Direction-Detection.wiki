@@ -80,3 +80,7 @@
 - Found that the mount would not be able to support the DOA antenna. 
 - Designed a 3D Model in Catia V5 that can be printed to support the antenna mounting in the RF chamber.
 - Sent the mount design to Justin at the MicaPlex to be 3D Printed.
+
+**Nov 3rd, 2020**
+- Regular class meeting was conducted.
+- Talked about final grading as well as the test documents and individual grades.
