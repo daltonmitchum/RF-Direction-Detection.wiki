@@ -84,3 +84,10 @@
 **Nov 3rd, 2020**
 - Regular class meeting was conducted.
 - Talked about final grading as well as the test documents and individual grades.
+
+**Nov 4th, 2020**
+- Conducted weekly meeting with Professor Rojas
+
+**Nov 5th, 2020**
+- Stand up Meeting.
+- Discussed grades for first sprint.
