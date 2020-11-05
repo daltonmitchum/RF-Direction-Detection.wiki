@@ -60,5 +60,9 @@
 10/29
 * Sprint 2 demo
 
-11/3
+11/03
 * Watch EAGLE tutorials to aid with creating PCB layout 
+
+11/04
+* Simulate SPDT switch on ADS. 
+* Set up meeting time with Justin to go over ADS. 
