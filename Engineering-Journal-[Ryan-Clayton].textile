@@ -91,3 +91,8 @@
 **Nov 5th, 2020**
 - Stand up Meeting.
 - Discussed grades for first sprint.
+
+**Nov 9th, 2020**
+- Had team meeting to discuss progress and the test plan document.
+- Contacted Justin at MicaPlex, waiting on antenna mount to be printed.
+- Once antenna mount is printed the antenna will be tested in the chamber (Justin said shooting for Wednesday to test).
