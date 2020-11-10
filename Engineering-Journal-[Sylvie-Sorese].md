@@ -66,3 +66,10 @@
 11/04
 * Simulate SPDT switch on ADS. 
 * Set up meeting time with Justin to go over ADS. 
+
+11/06
+* Met with Justin to work on ADS simulations for the switching designs. 
+
+11/10
+* Work on Test Plan V1.
+* Work on ADS switch design and simulations. 
