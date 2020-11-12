@@ -101,3 +101,6 @@
 - Ran Multiple cycles of the antenna inside of chamber.
 - Received expected gain plots and dispersion on antenna is acceptable.
 - Normalize gain of about 2 dB was captured at 0 degrees.
+
+**Nov 12th, 2020**
+- Attended standup meeting with Dr. Liu.
