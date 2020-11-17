@@ -73,3 +73,9 @@
 11/10
 * Work on Test Plan V1.
 * Work on ADS switch design and simulations. 
+
+11/11
+* Work on ADS switch design and simulations. 
+
+11/13
+* Finalize simulations for ADS SPDT switch designs.
