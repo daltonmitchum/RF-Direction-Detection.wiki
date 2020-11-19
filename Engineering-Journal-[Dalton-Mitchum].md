@@ -68,6 +68,12 @@
          - reviewing Linux commands
          - starting to research FM modulation and demodulation
 
- 
+11/5/20 - Meeting with Justin
+        - Tested SDR
+        - Tried out Airspy
+11/9/20 - Attempted to get Ubuntu running on my laptop
 
+11/11/20 - Ubuntu is now working on my laptop!
+         - GNU Radio Companion is able to be used
 
+11/19/20 - Working in lab with SDR/GNU radio
