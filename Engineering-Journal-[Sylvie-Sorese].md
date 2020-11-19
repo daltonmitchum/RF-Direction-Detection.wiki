@@ -78,4 +78,7 @@
 * Work on ADS switch design and simulations. 
 
 11/13
-* Finalize simulations for ADS SPDT switch designs.
+* Finalize simulations for ADS SPDT switch designs
+
+11/19
+* Updated ADS simulations to have correct parameters for center frequency of 5.8 GHz instead of 5 GHz.
