@@ -82,3 +82,13 @@
 
 11/19
 * Updated ADS simulations to have correct parameters for center frequency of 5.8 GHz instead of 5 GHz.
+
+11/29
+* Work on updating final version of SDS. 
+* Work on updating final version of SRS.
+* Look into finding library to use for EAGLE PCB layout. 
+
+11/30 
+* Work on updating final version of SDS. 
+* Work on updating final version of SRS.
+* Work on updating final version of Test Plan. 
