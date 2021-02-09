@@ -22,3 +22,7 @@
 2/8/21:
 * Connected HackRf One to GNU radio. got a reading but it was static.
 * Next is to test the block with an antenna to confirm that it is getting a correct reading at 915 MHz. 
+
+2/9/2021:
+* Picked up an antenna from the RF lab.
+* Tested out the antenna, I think I'm getting a 915MHz signal will confirm with my team on the Tuesday meeting. 
