@@ -15,6 +15,9 @@
 
 9/10/20 - Completed third scrum training by GoSkills. 
         - Reviewed materials from Dr. Rojas.
+2/5/21 - Met with Justin
+       - GNU Radio
+2/9/21 - Redownload GNU Radio Companion to fix libraries
 
 9/13/20 - Attended/viewed Webinar on DoA provided by Dr. Rojas.
 
