@@ -1,0 +1,13 @@
+2/2/21
+-Met with Ryan and went over the different aspects of the project and what needed to be finished for this semester
+
+2/3/21
+-Got the Raspberry Pi in order to start working on it
+
+2/8/21
+-Researched what is needed for the Raspberry Pi
+-Need several parts for the Raspberry Pi: power cable, SD card of 8GB minimum, keyboard/mouse, monitor, hdmi cable
+-SD card will hold the Raspberry OS
+-keyboard/mouse, monitor, and hdmi cable to interact with it
+-Power cable for power
+-optional case for the board, would be good for finished product
