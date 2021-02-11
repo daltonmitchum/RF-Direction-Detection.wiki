@@ -11,3 +11,7 @@
 -keyboard/mouse, monitor, and hdmi cable to interact with it
 -Power cable for power
 -optional case for the board, would be good for finished product
+
+2/11/21
+-Purchased parts for Raspberry Pi
+-Should be arriving Saturday
