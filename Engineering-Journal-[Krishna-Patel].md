@@ -31,3 +31,6 @@
 * Met with Dalton to discuss what we had with the GNU radio
 * Tested the HackRF One on Airspy and GNU Radio, got the same readings and tested center frequency of 102.5 to make sure we are getting correct readings. 
 * First was trying WX GUI blocks but was not getting the proper audio gain and was too complex, then tried QT GUI much less complex and was able to get multiple graphs. 
+
+2/11/2021:
+* Assisted on updating some interface requirements on the SRS V1. 
