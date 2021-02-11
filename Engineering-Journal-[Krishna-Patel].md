@@ -26,3 +26,8 @@
 2/9/2021:
 * Picked up an antenna from the RF lab.
 * Tested out the antenna, I think I'm getting a 915MHz signal will confirm with my team on the Tuesday meeting. 
+
+2/10/2021:
+* Met with Dalton to discuss what we had with the GNU radio
+* Tested the HackRF One on Airspy and GNU Radio, got the same readings and tested center frequency of 102.5 to make sure we are getting correct readings. 
+* First was trying WX GUI blocks but was not getting the proper audio gain and was too complex, then tried QT GUI much less complex and was able to get multiple graphs. 
