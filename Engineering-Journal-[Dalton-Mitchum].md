@@ -80,3 +80,9 @@
          - GNU Radio Companion is able to be used
 
 11/19/20 - Working in lab with SDR/GNU radio
+
+2/1/21 - Working on examples from tutorials on wiki and youtube, I am missing some dependencies
+
+2/5/21 - met with Justin about gnu radio
+
+2/10/21 - Met with Krishna,  redownload gnu companion
