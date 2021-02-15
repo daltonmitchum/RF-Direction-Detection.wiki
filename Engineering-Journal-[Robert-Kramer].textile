@@ -15,3 +15,9 @@
 2/11/21
 -Purchased parts for Raspberry Pi
 -Should be arriving Saturday
+
+2/15/21
+-Parts arrived and I downloaded the OS to the microSD card
+-Did run into some problems requiring me to redownload it 
+-Haven't been able to download applications to run some things, but its a work in progress
+-May need to get a 16GB microSD card because I'm not sure how much space the OS takes up and I will need to download several applications onto it
