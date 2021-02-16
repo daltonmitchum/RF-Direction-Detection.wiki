@@ -88,3 +88,7 @@
 2/10/21 - Met with Krishna,  redownload gnu companion
 
 2/11/21 - GNU companion setup for linux
+
+2/13/21 - GNU companion setup for linux
+
+2/16/21 - GNU companion, meeting with Justin
