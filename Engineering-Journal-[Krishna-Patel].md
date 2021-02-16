@@ -34,3 +34,6 @@
 
 2/11/2021:
 * Assisted on updating some interface requirements on the SRS V1. 
+
+2/15/2021:
+* Researched how to transfer data from GNU radio to a file. Seems to be adding a couple lines of code in the Python script along with some things concerning Matlab. 
