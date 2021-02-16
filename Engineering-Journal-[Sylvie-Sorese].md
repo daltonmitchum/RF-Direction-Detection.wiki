@@ -93,5 +93,8 @@
 * Work on updating final version of SRS.
 * Work on updating final version of Test Plan. 
 
+02/09
+* Filmed overview video about Senior Design Project at the Micaplex. 
+
 02/11
 * Work on updating the first version of the SRS for this semester. 
