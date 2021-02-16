@@ -93,6 +93,12 @@
 * Work on updating final version of SRS.
 * Work on updating final version of Test Plan. 
 
+12/07 
+* Work on final presentation for final demo. 
+
+12/09 
+* Present final demo for the semester. 
+
 02/09
 * Filmed overview video about Senior Design Project at the Micaplex. 
 
