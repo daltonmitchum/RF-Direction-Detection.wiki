@@ -100,7 +100,8 @@
 * Present final demo for the semester. 
 
 02/03
-* Team Meeting to discuss product backlog and give Krishna and Robert parts of the project to work on.
+* Team Meeting to discuss Krishna and Robert's parts of the project.
+* Updated backlog. 
 
 02/09
 * Filmed overview video about Senior Design Project at the Micaplex. 
