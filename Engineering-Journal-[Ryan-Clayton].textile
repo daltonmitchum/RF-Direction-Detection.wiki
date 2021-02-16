@@ -124,3 +124,11 @@
 
 **Dec 9th, 2020**
 - PRESENT PROJECT.
+
+**Feb 1st, 2021**
+- Finished construction of the Antenna Array.
+- Submitted proposal to Qorvo for sponsorship.
+
+**Feb 14th, 2021**
+- Began building the direction calculation software using Python.
+
