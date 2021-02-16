@@ -99,8 +99,14 @@
 12/09 
 * Present final demo for the semester. 
 
+02/03
+* Team Meeting to discuss product backlog and give Krishna and Robert parts of the project to work on.
+
 02/09
 * Filmed overview video about Senior Design Project at the Micaplex. 
 
 02/11
 * Work on updating the first version of the SRS for this semester. 
+
+02/16
+* Set up meeting with Hanson to verify switching simulations. 
