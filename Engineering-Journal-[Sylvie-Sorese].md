@@ -92,3 +92,6 @@
 * Work on updating final version of SDS. 
 * Work on updating final version of SRS.
 * Work on updating final version of Test Plan. 
+
+02/11
+* Work on updating the first version of the SRS for this semester. 
