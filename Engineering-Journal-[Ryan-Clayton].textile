@@ -132,3 +132,6 @@
 **Feb 14th, 2021**
 - Began building the direction calculation software using Python.
 
+**Feb 17th, 2021**
+- Spent today figuring out a secondary calculation method to find a tighter angle of arrrival. 
+
