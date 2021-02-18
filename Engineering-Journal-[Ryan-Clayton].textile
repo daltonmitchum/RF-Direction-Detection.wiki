@@ -133,5 +133,10 @@
 - Began building the direction calculation software using Python.
 
 **Feb 17th, 2021**
-- Spent today figuring out a secondary calculation method to find a tighter angle of arrrival. 
+- Spent today figuring out a secondary calculation method to find a tighter angle of arrival.
+- Began developing GUI to display direction on the 4 inch display.
+
+**Feb 18th, 2021**
+- Went to MicaPlex to develop layouts to print PCB Boards.
+- Worked on documentation and developing a schematic.
 
