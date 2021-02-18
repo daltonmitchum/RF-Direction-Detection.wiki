@@ -37,3 +37,13 @@
 
 2/15/2021:
 * Researched how to transfer data from GNU radio to a file. Seems to be adding a couple lines of code in the Python script along with some things concerning Matlab. 
+
+2/16/2021: 
+* Updated some sections of the SDD document including GNU radio and SDR aspects.
+
+2/17/2021: 
+*Added file_sink block and connected it to the osmocom blcok in the GNU radio diagram, it will take the data collected and print it to a .dat file.
+
+2/18/2021:
+* Picked up SDR today to test out if it will print properly to the .dat file. If it does then I will convert the binary data to a readable csv file in Matlab.
+  
