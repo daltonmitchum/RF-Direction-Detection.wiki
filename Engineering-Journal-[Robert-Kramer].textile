@@ -21,3 +21,10 @@
 -Did run into some problems requiring me to redownload it 
 -Haven't been able to download applications to run some things, but its a work in progress
 -May need to get a 16GB microSD card because I'm not sure how much space the OS takes up and I will need to download several applications onto it
+
+2/18/21
+-Looked up how to use the different pins 
+-Python looks to be the best way to use them
+-Was able to connect a breadboard to it and got an LED to light up using the GPIO pins
+-Met with Ryan to go over specifics of the switches for the antennas
+-Should be able to hook up the different pins to the switches and act as if they are LEDs because that provides power which will activate the switches based on which pins are on
