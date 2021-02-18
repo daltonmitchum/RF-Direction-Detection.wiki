@@ -111,3 +111,8 @@
 
 02/16
 * Set up meeting with Hanson to verify switching simulations. 
+
+02/18
+* Met with Hanson and verified simulations. 
+* Began circuit layout for the double throw switch. 
+* Reviewed SDS. 
