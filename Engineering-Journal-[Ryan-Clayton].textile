@@ -140,3 +140,7 @@
 - Went to MicaPlex to develop layouts to print PCB Boards.
 - Worked on documentation and developing a schematic.
 
+**Feb 23rd, 2021**
+- Explored vector analysis as a suitable calculation method.
+- began to rewrite code to incorporate vector analysis as main form of calculation.
+
