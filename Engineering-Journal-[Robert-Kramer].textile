@@ -28,6 +28,3 @@
 -Was able to connect a breadboard to it and got an LED to light up using the GPIO pins
 -Met with Ryan to go over specifics of the switches for the antennas
 -Should be able to hook up the different pins to the switches and act as if they are LEDs because that provides power which will activate the switches based on which pins are on
-
-2/23/21
--Have been sick the last week so haven't been able to do any work
