@@ -48,12 +48,19 @@
 * Picked up SDR today to test out if it will print properly to the .dat file. If it does then I will convert the binary data to a readable txt file in Matlab.
 
 2/19/2021: 
-* file_sink block works properly data was transferred to a .dat file for now. It is in a binary format will have to use Matlab to convert the data. The only thing I see is that it's a lot of data as the when running the program for 5 seconds makes the .dat file 200 MB. When running for 5 minutes it made the file size to 2 GB.
+* file_sink block works properly data was transferred to a .dat file for now. It is in a binary format will have to use Matlab to convert the data. The only thing I see is that it's a lot of data as when running the program for 5 seconds makes the .dat file 200 MB. When running for 5 minutes it made the file size to 2 GB.
 
 2/21/2021:
-* Converted data from the .dat file into a readable complex numbers  Matlab since the files are so large it take some time to convert. Also for testing purposes to make sure the data converted is correct I plotted the data and it seems correct. 
+* Converted data from the .dat file into a readable complex numbers  Matlab since the files are so large it takes some time to convert. Also for testing purposes to make sure the data converted is correct I plotted the data and it seems correct. 
 
 2/22/2021:
 * Transferred the data converted to a .txt file. Not sure if this is exactly what they need or the format they need it in; will ask in the meeting and make any changes necessary. 
 
+2/23/2021:
+* Spoke to my team and Liu about the data, might shorten the bandwidth to get exactly what we need or condense the amount of data recorded. 
 
+2/24/2021: 
+* Had a team meeting to discuss the Sprint Demo presentation. Created slides for the Sprint 1 Demo.
+
+2/25/2021:
+* Sprint 1 Demo Presentation 
