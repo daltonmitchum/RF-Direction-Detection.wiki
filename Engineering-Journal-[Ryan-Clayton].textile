@@ -129,6 +129,13 @@
 - Finished construction of the Antenna Array.
 - Submitted proposal to Qorvo for sponsorship.
 
+**Feb 5th, 2021**
+- Received funding from Qorvo.
+- Began Explore what options might be best for doing direction of arrival calculations. MATLAB, Java, Python and C are all be considered as languages. Have to see what will interface and run best with the equipment that we have.
+
+**Feb 8th, 2021**
+- Attempting to see what approach for signal triangulation will work best as far the math calculations are concerned.  
+
 **Feb 14th, 2021**
 - Began building the direction calculation software using Python.
 
@@ -137,10 +144,16 @@
 - Began developing GUI to display direction on the 4 inch display.
 
 **Feb 18th, 2021**
-- Went to MicaPlex to develop layouts to print PCB Boards.
+- Went to MicaPlex to develop layouts to print PCB Boards. Hansen Got us started on ADS designing footprints for our parts.
 - Worked on documentation and developing a schematic.
+
+**Feb 22nd, 2021**
+- Finally found a suitable direction of arrival calculation method utilizing Vector Analysis.
 
 **Feb 23rd, 2021**
 - Explored vector analysis as a suitable calculation method.
 - began to rewrite code to incorporate vector analysis as main form of calculation.
+
+**Feb 24th, 2021**
+- Prepared demo material for tomorrows sprint demo.
 
