@@ -116,3 +116,11 @@
 * Met with Hanson and verified simulations. 
 * Began circuit layout for the double throw switch. 
 * Reviewed SDS. 
+
+02/22
+* Adjusted circuit schematic for SPDT switch to fix circuit layout. 
+* Continued to work on the circuit layout. 
+
+02/25
+* Worked on demo presentation for Sprint 1. 
+* Finalized "rough" version of the circuit layout. Some minor scaling adjustments will need to be made before printing the board. 
