@@ -157,3 +157,9 @@
 **Feb 24th, 2021**
 - Prepared demo material for tomorrows sprint demo.
 
+**Mar 1st, 2021**
+- Beginning design for 3 printed antenna and casing. For right now it looks like there will be a casing for the hardware the antenna and housing for the screen all being printed. 
+
+**Mar 3rd, 2021** 
+- Put together parts list to send off to Dr. Rojas to utilize our Qorvo funding.
+
