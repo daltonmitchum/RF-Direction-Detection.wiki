@@ -64,3 +64,6 @@
 
 2/25/2021:
 * Sprint 1 Demo Presentation 
+
+3/3/2021:
+* Updated SRS, included more requirements along with adding user cases and some nonfunctional requirements. Looked into frequency modulation in GNU radio. Tested some new things out after adding the Complex to Mag^2 block. 
