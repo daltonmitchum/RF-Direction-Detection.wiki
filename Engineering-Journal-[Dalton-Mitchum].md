@@ -92,3 +92,7 @@
 2/13/21 - GNU companion setup for linux
 
 2/16/21 - GNU companion, meeting with Justin
+
+3/2/21 - Meeting with Liu and Justin
+
+3/4/21 - Research of GNU radio on raspberry pi
