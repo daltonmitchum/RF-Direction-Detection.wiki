@@ -36,16 +36,16 @@
 * Assisted on updating some interface requirements on the SRS V1. 
 
 2/15/2021:
-* Researched how to transfer data from GNU radio to a file. Seems to be adding a couple lines of code in the Python script along with some things concerning Matlab. 
+* Researched how to transfer data from GNU radio to a file. Seems to be adding a couple of lines of code in the Python script along with some things concerning Matlab. 
 
 2/16/2021: 
 * Updated some sections of the SDD document including GNU radio and SDR aspects.
 
 2/17/2021: 
-* Added file_sink block and connected it to the osmocom blcok in the GNU radio diagram, it will take the data collected and print it to a .dat file.
+* Added file_sink block and connected it to the osmocom block in the GNU radio diagram, it will take the data collected and print it to a .dat file.
 
 2/18/2021:
-* Picked up SDR today to test out if it will print properly to the .dat file. If it does then I will convert the binary data to a readable txt file in Matlab.
+* Picked up SDR today to test out if it will print properly to the .dat file. If it does then I will convert the binary data to a readable .txt file in Matlab.
 
 2/19/2021: 
 * file_sink block works properly data was transferred to a .dat file for now. It is in a binary format will have to use Matlab to convert the data. The only thing I see is that it's a lot of data as when running the program for 5 seconds makes the .dat file 200 MB. When running for 5 minutes it made the file size to 2 GB.
@@ -67,3 +67,9 @@
 
 3/3/2021:
 * Updated SRS, included more requirements along with adding user cases and some nonfunctional requirements. Looked into frequency modulation in GNU radio. Tested some new things out after adding the Complex to Mag^2 block. 
+
+3/5/2021:
+* Met up with Dalton to explain what I have and what's left to be done. Emailed him the files I had. 
+
+3/8/2021:
+* Updated Test Plan. 
