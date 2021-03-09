@@ -44,3 +44,6 @@
 -Overall seems like it should work
 -Unsure if the current switch supports 3 pins (there's a note in the documentation for the switch)
 -Need to decide how long we want each antenna to be on before switching to the next
+
+3/9/21
+-Worked on refining the program
