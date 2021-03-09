@@ -112,6 +112,9 @@
 02/16
 * Set up meeting with Hanson to verify switching simulations. 
 
+02/17
+* Weekly team meeting. 
+
 02/18
 * Met with Hanson and verified simulations. 
 * Began circuit layout for the double throw switch. 
@@ -124,3 +127,16 @@
 02/25
 * Worked on demo presentation for Sprint 1. 
 * Finalized "rough" version of the circuit layout. Some minor scaling adjustments will need to be made before printing the board. 
+
+02/26
+* Met with Ryan to look at the SPDT circuit layout and make minor adjustments for overlapping issue. 
+
+03/02
+* Finished adjusting the overlapping issue on SPDT circuit layout. 
+
+03/04
+* Emailed Hanson about scaling issue on ADS, to see if this is even an issue. 
+* Tried troubleshooting SPDT layout for scaling issue... Hanson doesn't know the issue either. Meeting with him next week. 
+
+03/09
+* Generated high level circuit layout for SP4T switch. 
