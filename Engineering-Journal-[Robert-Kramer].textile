@@ -47,3 +47,4 @@
 
 3/9/21
 -Worked on refining the program
+-Creating individual functions for each antenna and switch
