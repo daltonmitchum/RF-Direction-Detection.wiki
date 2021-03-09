@@ -75,4 +75,4 @@
 * Updated all sections on the Test Plan included the new requirements that were added to the SRS. 
 
 3/9/2021: 
-* Updated Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. MAy have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. Updated test cases on the test plans for hardware and software requirements. 
+* Updated Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. MAy have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. Updated test cases on the test plans for hardware and software requirements. Look into creating a simulated wave in Simulink for testing purposes. 
