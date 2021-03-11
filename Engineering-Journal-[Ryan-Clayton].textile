@@ -163,3 +163,6 @@
 **Mar 3rd, 2021** 
 - Put together parts list to send off to Dr. Rojas to utilize our Qorvo funding.
 
+**Mar 11th, 2021**
+- Spoke with Blake Roberts at the RF Engineering Lab. Getting documentations from him to assist Krishna with the loading of the GNU radio software onto the Raspberry PI.
+- Im currently working together with Sabrina Yepez in the RF Lab on getting trained on picker and PCB printer. Sylvie and I will finalize layouts in the next 24-48 Hours and get them ready to print. I will then get with Sabrina Early next week to print and assemble boards. Once this process is complete, we can utilize LNA to measure loss characteristics of our Trans Lines. 
