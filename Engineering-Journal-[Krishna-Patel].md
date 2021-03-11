@@ -75,4 +75,7 @@
 * Updated all sections on the Test Plan included the new requirements that were added to the SRS. 
 
 3/9/2021: 
-* Updated Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. MAy have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. Updated test cases on the test plans for hardware and software requirements. Look into creating a simulated wave in Simulink for testing purposes. 
+* Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. MAy have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. Updated test cases on the test plans for hardware and software requirements. Look into creating a simulated wave in Simulink for testing purposes. 
+
+3/10/2021:
+* After having the team meeting, it seems like the frequency modulation I had before will work for what we need. Also spoke about how since everything is going to be in Python I'll be changing the file conversion in Matlab to Python so I'll start working on that. GNU radio is already on Python so no changes will be needed there. 
