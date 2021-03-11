@@ -140,3 +140,6 @@
 
 03/09
 * Generated high level circuit layout for SP4T switch. 
+
+03/11
+* Worked on scaling and sizing issue. Still having issues with this. Meeting with Ryan at the lab tomorrow. 
