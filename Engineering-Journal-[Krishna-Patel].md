@@ -79,3 +79,9 @@
 
 3/10/2021:
 * After having the team meeting, it seems like the frequency modulation I had before will work for what we need. Also spoke about how since everything is going to be in Python I'll be changing the file conversion in Matlab to Python so I'll start working on that. GNU radio is already on Python so no changes will be needed there. 
+
+3/11/2021:
+* Worked on converting the file_sink file from GNU radio on Python. I was struggling trying to figure out how to convert the unreadable binary to something readable. Did some research and found that you can use NumPy to read and convert files to any form needed. I got it to convert it into floating numbers in a 1D Array. 
+
+3/12/2021:
+* Met up with Dalton to get GNU radio installed on his computer. Worked on converting the floating-point numbers to complex numbers. Checked to make sure the output was correct by matching it to the values converted from Matlab. 
