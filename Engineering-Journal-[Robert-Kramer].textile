@@ -48,3 +48,13 @@
 3/9/21
 -Worked on refining the program
 -Creating individual functions for each antenna and switch
+
+3/12/21
+-Gave Raspberry Pi to Krishna 
+
+3/16/21
+-Got funding from Qorvo
+-Talked with Dr. Rojas about new items to be ordered
+-Parts for Raspberry Pi (hdmi cable, bigger storage, mouse + keyboard) (had been using mine but will need ones to permanently stay with the equipment)
+-Dr. Rojas told us that we may need to get a Raspberry Pi 4 since GNU might run slow on the Raspberry Pi 3 that we have
+-Might end up with one since we have a larger budget
