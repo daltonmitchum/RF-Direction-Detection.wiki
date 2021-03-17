@@ -85,3 +85,12 @@
 
 3/12/2021:
 * Met up with Dalton to get GNU radio installed on his computer. Worked on converting the floating-point numbers to complex numbers. Checked to make sure the output was correct by matching it to the values converted from Matlab. 
+
+3/15/2021:
+* Updated certain sections on the SDS for version 2 that is due on Thursday.
+
+3/16/2021:
+* Spoke with Dr. Rojas about what we need for the SDR and if the HackRf One is working properly for what we need. He also said that we might have some difficulty installing GNU Radio on Raspberry Pi 3. Could possibly be ordering Raspberry Pi 4 instead for GNU radio to work properly. 
+
+3/17/2021: 
+* Updated Test Plan added necessary figures in the document. Had our group meeting to discuss any updates or roadblocks we were having. Also met up with Dr. Rojas to pick up my key for the RF lab. 
