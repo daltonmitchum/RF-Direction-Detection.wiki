@@ -143,3 +143,11 @@
 
 03/11
 * Worked on scaling and sizing issue. Still having issues with this. Meeting with Ryan at the lab tomorrow. 
+
+03/12
+* Met with Ryan and Hanson in the Micaplex to work on SPDT PCB design errors.
+* Found error in ADS settings and fixed it. The SPDT PCB layout is now to proper scale.
+* Began SP4T PCB layout. 
+
+03/15
+* Continued working on SP4T PCB layout. 
