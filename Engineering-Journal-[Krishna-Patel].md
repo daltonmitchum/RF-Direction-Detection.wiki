@@ -48,7 +48,8 @@
 * Picked up SDR today to test out if it will print properly to the .dat file. If it does then I will convert the binary data to a readable .txt file in Matlab.
 
 2/19/2021: 
-* file_sink block works properly data was transferred to a .dat file for now. It is in a binary format will have to use Matlab to convert the data. The only thing I see is that it's a lot of data as when running the program for 5 seconds makes the .dat file 200 MB. When running for 5 minutes it made the file size to 2 GB.
+* file_sink block works properly data was transferred to a .dat file for now. It is in a binary format will have to use Matlab to convert the data.
+* The only thing I see is that it's a lot of data as when running the program for 5 seconds makes the .dat file 200 MB. When running for 5 minutes it made the file size to 2 GB.
 
 2/21/2021:
 * Converted data from the .dat file into a readable complex numbers  Matlab since the files are so large it takes some time to convert. Also for testing purposes to make sure the data converted is correct I plotted the data and it seems correct. 
@@ -66,7 +67,9 @@
 * Sprint 1 Demo Presentation 
 
 3/3/2021:
-* Updated SRS, included more requirements along with adding user cases and some nonfunctional requirements. Looked into frequency modulation in GNU radio. Tested some new things out after adding the Complex to Mag^2 block. 
+* Updated SRS, included more requirements along with adding user cases and some nonfunctional requirements. 
+* Looked into frequency modulation in GNU radio. 
+* Tested some new things out after adding the Complex to Mag^2 block. 
 
 3/5/2021:
 * Met up with Dalton to explain what I have and what's left to be done. Emailed him the files I had. 
@@ -75,16 +78,22 @@
 * Updated all sections on the Test Plan included the new requirements that were added to the SRS. 
 
 3/9/2021: 
-* Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. MAy have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. Updated test cases on the test plans for hardware and software requirements. Look into creating a simulated wave in Simulink for testing purposes. 
+* Did some more research on how to do frequency modulation, as what I currently have works but it messes with the output a little. When listening to the audio it will cut off instead of having a continuous stream. May have to try Complex to Mag instead of Mag^2. Will meet with Dalton about it and discuss it. 
+* Updated test cases on the test plans for hardware and software requirements. 
+* Look into creating a simulated wave in Simulink for testing purposes. 
 
 3/10/2021:
-* After having the team meeting, it seems like the frequency modulation I had before will work for what we need. Also spoke about how since everything is going to be in Python I'll be changing the file conversion in Matlab to Python so I'll start working on that. GNU radio is already on Python so no changes will be needed there. 
+* After having the team meeting, it seems like the frequency modulation I had before will work for what we need. 
+* Also spoke about how since everything is going to be in Python I'll be changing the file conversion in Matlab to Python so I'll start working on that. * GNU radio is already on Python so no changes will be needed there. 
 
 3/11/2021:
-* Worked on converting the file_sink file from GNU radio on Python. I was struggling trying to figure out how to convert the unreadable binary to something readable. Did some research and found that you can use NumPy to read and convert files to any form needed. I got it to convert it into floating numbers in a 1D Array. 
+* Worked on converting the file_sink file from GNU radio on Python. I was struggling trying to figure out how to convert the unreadable binary to something readable. 
+* Did some research and found that you can use NumPy to read and convert files to any form needed.
+* I got it to convert it into floating numbers in a 1D Array. 
 
 3/12/2021:
-* Met up with Dalton to get GNU radio installed on his computer. Worked on converting the floating-point numbers to complex numbers. Checked to make sure the output was correct by matching it to the values converted from Matlab. 
+* Met up with Dalton to get GNU radio installed on his computer. 
+* Worked on converting the floating-point numbers to complex numbers. Checked to make sure the output was correct by matching it to the values converted from Matlab. 
 
 3/15/2021:
 * Updated certain sections on the SDS for version 2 that is due on Thursday.
@@ -93,4 +102,6 @@
 * Spoke with Dr. Rojas about what we need for the SDR and if the HackRf One is working properly for what we need. He also said that we might have some difficulty installing GNU Radio on Raspberry Pi 3. Could possibly be ordering Raspberry Pi 4 instead for GNU radio to work properly. 
 
 3/17/2021: 
-* Updated Test Plan added necessary figures in the document. Had our group meeting to discuss any updates or roadblocks we were having. Also met up with Dr. Rojas to pick up my key for the RF lab. 
+* Updated Test Plan added necessary figures in the document. 
+* Had our group meeting to discuss any updates or roadblocks we were having. 
+* Also met up with Dr. Rojas to pick up my key for the RF lab. 
