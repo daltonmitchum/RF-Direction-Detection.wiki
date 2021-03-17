@@ -50,7 +50,7 @@
 -Creating individual functions for each antenna and switch
 
 3/12/21
--Gave Raspberry Pi to Krishna 
+-Brought Raspberry Pi to lab for Krishna and Dalton
 
 3/16/21
 -Got funding from Qorvo
@@ -58,3 +58,8 @@
 -Parts for Raspberry Pi (hdmi cable, bigger storage, mouse + keyboard) (had been using mine but will need ones to permanently stay with the equipment)
 -Dr. Rojas told us that we may need to get a Raspberry Pi 4 since GNU might run slow on the Raspberry Pi 3 that we have
 -Might end up with one since we have a larger budget
+
+3/17/21
+-Quick update to/from team
+-We will be changing to a Raspberry Pi 4, though maybe we can make use of both of them
+-Small changes to the SDS
