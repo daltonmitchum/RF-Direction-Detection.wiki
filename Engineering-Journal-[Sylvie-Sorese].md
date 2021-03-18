@@ -156,3 +156,4 @@
 * Met with Ryan at the MicaPlex from 10:45-1:45.
 * Continued SP4T switch schematic design to attain correct response. 
 * Reviewed SPDT layout with Ryan. 
+* Updated portions of the SDS. 
