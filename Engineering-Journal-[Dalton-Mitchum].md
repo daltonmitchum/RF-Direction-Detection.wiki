@@ -96,3 +96,20 @@
 3/2/21 - Meeting with Liu and Justin
 
 3/4/21 - Research of GNU radio on raspberry pi
+
+3/5/21 - I met up with Krishna and she explained what she had done on her part for GNU radio on Windows. 
+
+3/7/21 - I received the .grc files from Krishna she had created to test on my GNU radio companion once I had the Windows version working.
+
+3/10/21 - I downloaded and setup GNU radio companion on windows but had some issues running the .grc files from Krishna.
+
+3/11/21 - Ryan emailed me the instructions of setting up GNU radio on the Raspberry Pi that he received from Blake who received it from Daniel. 
+
+3/12/21 - I met with Krisha to resolve my issue and we got GNU radio to work on windows for me! I will now move to get GNU radio/hackRF working on the Raspberry Pi.
+
+3/16/21 - I took the raspberry pi and hackrf to setup GNU radio companion. The download and setup process took a bit but it seemed to be setup correctly for the most part but I had missing block, osmosdr, that were necessary to run the .grc files Krishna provided me.
+
+3/17/21 - I contacted Krishna to inform her of the issue and she told me Dr. Rojas was ordering a Raspberry Pi 4 for us. We had our weekly group meeting to discuss any updates or issues. Everyone seems to be making good progress. I explained I was able to get GNU radio onto the raspberry pi, however, I was having issues with installing osmosdr. We should be receiving the raspberry pi model 4 soon from Dr. Rojas to resolve the issues.
+
+3/18/21 - I looked over the SDD, I had no new major changes aside from the Raspberry pi switching from the model 3 to the model 4.
+
