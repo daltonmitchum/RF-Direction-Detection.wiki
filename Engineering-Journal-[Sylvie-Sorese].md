@@ -149,5 +149,10 @@
 * Found error in ADS settings and fixed it. The SPDT PCB layout is now to proper scale.
 * Began SP4T PCB layout. 
 
-03/15
-* Continued working on SP4T PCB layout. 
+03/16
+* Began reworking SP4T switch schematic in preparation for PCB layout. 
+
+03/18
+* Met with Ryan at the MicaPlex from 10:45-1:45.
+* Continued SP4T switch schematic design to attain correct response. 
+* Reviewed SPDT layout with Ryan. 
