@@ -157,3 +157,6 @@
 * Continued SP4T switch schematic design to attain correct response. 
 * Reviewed SPDT layout with Ryan. 
 * Updated portions of the SDS. 
+
+03/22 
+* Began putting together the Sprint 2 demo presentation. 
