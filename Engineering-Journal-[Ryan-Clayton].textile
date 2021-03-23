@@ -177,4 +177,8 @@
 -Continued working on the design layout for the SP4T switch. was able to get the SPDT switch exported to DXF format for printing.
 
 **Mar 18th, 2021**
--PRINTING HAS BEGUN!!!!!
+- Finished the design on the SPDT switch and ran final simulations to verify.
+- Printed the SPDT switch. Connectors and mini circuit components need to be mounted to the board and then they will be ready to test. 
+
+**Mar 19th, 2021**
+- Worked on the SP4T switch and am almost done with design and simulation. Will be printing this board soon along with the Filter and Amp Board.
