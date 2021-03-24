@@ -105,3 +105,14 @@
 * Updated Test Plan added necessary figures in the document. 
 * Had our group meeting to discuss any updates or roadblocks we were having. 
 * Also met up with Dr. Rojas to pick up my key for the RF lab. 
+
+3/23/2021:
+* Had our bi-weekly scrum meeting. Not many changes since we are meeting up to assemble the system tomorrow
+
+3/24/2021:
+* Rojas notified us that the Raspberry Pi 4 came in so we can began installing the OS system along with GNU radio on it. 
+* Meeting up with my team to assemble the system in the RF Lab.
+* Added my slides in the Sprint 2 demo presentation.
+
+3/25/2021:
+* Sprint 2 Demo Presentation. 
