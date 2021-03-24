@@ -67,5 +67,5 @@
 3/23/21
 -The GPIO pins for the Raspberry Pi 3 & 4 are pretty much identical
 -GPIO pins have the number they are and then where they are on the board
--The pins we will be able to use are GPIO 17 at pin {11}, 27 [13], 22 [15], 23 [16], 24 [18], 25 [22], 5 [29], 6 [31], 16 [36], and 26 [37] 
+-The pins we will be able to use are GPIO 17 at pin {11}, 27 {13}, 22 {15}, 23 {16}, 24 {18}, 25 {22}, 5 {29}, 6 {31}, 16 {36}, and 26 {37}
 -Should just be able to plug these into the Python code and plug the antennas into the corresponding pins and it should run properly
