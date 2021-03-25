@@ -182,3 +182,11 @@
 
 **Mar 19th, 2021**
 - Worked on the SP4T switch and am almost done with design and simulation. Will be printing this board soon along with the Filter and Amp Board.
+
+**Mar 24th, 2021**
+- Had weekly meeting in person to discuss approach going forward and what needs to be accomplished. We discussed an approach for getting all of the code to work together and making the software seamless.
+
+**Mar 25th, 2021** 
+- Did some training on the picker so that we can continue manufacturing and mounting the components to the PCB's. 
+- Finished putting together the Sprint Demo.
+ 
