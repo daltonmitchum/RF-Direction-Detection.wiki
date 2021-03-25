@@ -113,3 +113,7 @@
 
 3/18/21 - I looked over the SDD, I had no new major changes aside from the Raspberry pi switching from the model 3 to the model 4.
 
+3/24/21 - Dr. Rojas dropped off the new Raspberry Pi at the RF Lab at the Micaplex. Ryan brought it to me and I set up the Pi OS and setup GNU radio companion onto the new device. I ran into much less issues than when I set it up on the model 3. I need to now test it with the HackRF.
+
+3/25/21 - I prepared for our Sprint 2 Demo. Now that GNU radio seems to be setup on the raspberry pi I am hoping to make good progress on the next sprint.
+
