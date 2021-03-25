@@ -160,3 +160,10 @@
 
 03/22 
 * Began putting together the Sprint 2 demo presentation. 
+
+03/24 
+* Team meeting in the RF lab: preparation for Spring 2 demo and team stand up meeting. 
+
+03/25
+* Research S-Parameter information on the SP4T switch. 
+* Continued rework of SP4T schematic for ideal s-parameter simulation. 
