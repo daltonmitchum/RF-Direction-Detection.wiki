@@ -107,12 +107,16 @@
 * Also met up with Dr. Rojas to pick up my key for the RF lab. 
 
 3/23/2021:
-* Had our bi-weekly scrum meeting. Not many changes since we are meeting up to assemble the system tomorrow
+* Had our bi-weekly scrum meeting. Not many changes since we are meeting up in person to discuss everything that has been done or what needs to be done. 
 
 3/24/2021:
-* Rojas notified us that the Raspberry Pi 4 came in so we can began installing the OS system along with GNU radio on it. 
-* Meeting up with my team to assemble the system in the RF Lab.
+* Rojas notified us that the Raspberry Pi 4 came in so we can begin installing the OS system along with GNU radio on it. 
+* Team meeting discussing what we have done so far and what needs to be done next. 
 * Added my slides in the Sprint 2 demo presentation.
 
 3/25/2021:
 * Sprint 2 Demo Presentation. 
+
+3/30/2021:
+* Updated Sprint Backlog. 
+* Look into what Ryan has for the GUI. 
