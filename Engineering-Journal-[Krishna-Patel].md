@@ -120,3 +120,9 @@
 3/30/2021:
 * Updated Sprint Backlog. 
 * Look into what Ryan has for the GUI. 
+
+3/31/2021:
+* Emailed the Python GUI code to Robert.
+* PLayed around with the code to see what everything does. Adjusted the format slightly to fit my screen, not sure if it was because of my screen or it will have to be readjusted again for the Raspberry Pi Screen.
+* Trying to brainstorm ideas of what can be done with the GUI
+* Trying to import direcitonOfArrival values from one file to the GUI file. 
