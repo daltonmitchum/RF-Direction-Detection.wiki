@@ -167,3 +167,7 @@
 03/25
 * Research S-Parameter information on the SP4T switch. 
 * Continued rework of SP4T schematic for ideal s-parameter simulation. 
+
+04/01
+* Met with Ryan in the lab to finalize a new layout for the SPDT PCB design. Started printing the new SPDT board. 
+* Also worked more on the layout for the SP4T PCB design. 
