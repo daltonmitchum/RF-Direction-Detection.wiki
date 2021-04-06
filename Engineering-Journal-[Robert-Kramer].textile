@@ -86,4 +86,7 @@
 -Currently trying to put it all on the Pi 4 and then will see about putting them all together in one script
 
 4/5/21
--Put all code onto Pi 4 so now not split across computers
+-Put all code onto Pi 4 so now not split across computers/devices
+
+4/6/21
+-Gave Pi 4 to Dalton
