@@ -189,4 +189,15 @@
 **Mar 25th, 2021** 
 - Did some training on the picker so that we can continue manufacturing and mounting the components to the PCB's. 
 - Finished putting together the Sprint Demo.
+
+**Apr 1st, 2021**
+- Redesigned and printed SPDT switch.
+- Mounted the switch with no visible or testable traces of bridging on the contacts or transmission lines.
+- Installed ports on the PCB.
+- Printed SP4T switch. (Needs switch mounting and ports installed)
+
+**Apr 6th, 2021**
+- Proof read system documentation and attended bi-weekly meeting.
+
+  
  
