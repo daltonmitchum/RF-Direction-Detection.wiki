@@ -126,3 +126,10 @@
 * PLayed around with the code to see what everything does. Adjusted the format slightly to fit my screen, not sure if it was because of my screen or it will have to be readjusted again for the Raspberry Pi Screen.
 * Trying to brainstorm ideas of what can be done with the GUI
 * Trying to import direcitonOfArrival values from one file to the GUI file. 
+
+4/5/2021:
+* Created Test Plan V2 updated all the requirements that have been tested and have been passed.
+
+4/6/2021:
+* Met up with Dalton to make sure the GNU radio files work properly on the Raspberry Pi 4.
+* Made sure the files are still printing correctly and edited the file names to be more applicable to the project instead of test files. 
