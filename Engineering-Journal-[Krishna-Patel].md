@@ -133,3 +133,8 @@
 4/6/2021:
 * Met up with Dalton to make sure the GNU radio files work properly on the Raspberry Pi 4.
 * Made sure the files are still printing correctly and edited the file names to be more applicable to the project instead of test files. 
+
+4/8/2021:
+* Updated SRS and SDS since the Final versions are due on the 13th. 
+* Will be meeting up with Dalton on Sunday to figure out a .txt editor that will work with the Raspberry Pi since we were having issues with it reading the file on Tuesday.
+* Will be meeting up with Robert to figure out a way to integrate all the python code to work simultaneously. Currently having problems getting the code to read the direction value that Python code returns.  
