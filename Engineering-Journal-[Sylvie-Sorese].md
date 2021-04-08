@@ -172,5 +172,8 @@
 * Met with Ryan in the lab to finalize a new layout for the SPDT PCB design. Started printing the new SPDT board. 
 * Also worked more on the layout for the SP4T PCB design. 
 
+04/07
+* Weekly team update meeting (sent in updates via group me this week). 
+
 04/08
 * Started on DC circuit design for powering switches for testing. 
