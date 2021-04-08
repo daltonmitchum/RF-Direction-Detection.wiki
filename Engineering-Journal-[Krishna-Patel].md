@@ -135,6 +135,6 @@
 * Made sure the files are still printing correctly and edited the file names to be more applicable to the project instead of test files. 
 
 4/8/2021:
-* Updated SRS and SDS since the Final versions are due on the 13th. The SRS is a pretty short document because the requirements of the system are pretty straight forward and not much else can be added. 
+* Updated SRS and SDS since the Final versions are due on the 13th. The SRS is a pretty short document because the requirements of the system are pretty straight forward and not much else can be added. There are also some components of the system that I don't know all the details so I have asked my group members to fill in those gaps. Included more requirements that were met but not added to the SRS. Added more figures to the SDS to explain the system such as schematics and PCB prints. 
 * Will be meeting up with Dalton on Sunday to figure out a .txt editor that will work with the Raspberry Pi since we were having issues with it reading the file on Tuesday.
 * Will be meeting up with Robert to figure out a way to integrate all the python code to work simultaneously. Currently having problems getting the code to read the direction value that Python code returns.  
