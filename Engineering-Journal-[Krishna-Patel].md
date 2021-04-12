@@ -138,3 +138,10 @@
 * Updated SRS and SDS since the Final versions are due on the 13th. The SRS is a pretty short document because the requirements of the system are pretty straight forward and not much else can be added. There are also some components of the system that I don't know all the details so I have asked my group members to fill in those gaps. Included more requirements that were met but not added to the SRS. Added more figures to the SDS to explain the system such as schematics and PCB prints. 
 * Will be meeting up with Dalton on Sunday to figure out a .txt editor that will work with the Raspberry Pi since we were having issues with it reading the file on Tuesday.
 * Will be meeting up with Robert to figure out a way to integrate all the python code to work simultaneously. Currently having problems getting the code to read the direction value that Python code returns.  
+
+4/11/2021:
+* Sent Dalton some links that might help him troubleshoot the UTF-8 file coding error we were getting since I could not meet up with him. 
+* Spoke with Robert and rescheduled to meet up on Wednesday to figure out how to combine all the code. 
+
+4/12/2021:
+* Put finishing touches on the SDS and SRS including the system architecture diagrams and internal communications figures it's just missing some hardware requirements which I spoke to my group about and they will add to it before turning it in tomorrow.  
