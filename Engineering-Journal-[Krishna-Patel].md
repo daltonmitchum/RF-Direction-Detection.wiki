@@ -145,4 +145,5 @@
 
 4/12/2021:
 * Put finishing touches on the SDS and SRS including the system architecture diagrams and internal communications figures it's just missing some hardware requirements which I spoke to my group about and they will add to it before turning it in tomorrow.  
-* I think I got the return value of doa (direction of arrival) to the GUI file. Asked Ryan what his test angle was to confirm the code I've written is getting the correct value. 
+* I think I got the return value of doa (direction of arrival) to the GUI file. Asked Ryan what his test angle was to confirm the code I've written is getting the correct value. It was not the correct value. I do see where my mistake was, I need to somehow initiate a DirectionCalculation loop in order to continuously receive the direction of arrival (doa) 
+* Meeting up with Ryan to get a better idea of what he had in mind when he was writing the code. I'm still a bit confused about the TestCase files and how that would correlate with the file the GNU radio prints out. 
