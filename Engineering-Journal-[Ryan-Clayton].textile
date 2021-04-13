@@ -199,5 +199,8 @@
 **Apr 6th, 2021**
 - Proof read system documentation and attended bi-weekly meeting.
 
+**Apr 13th, 2021**
+- Made final additions to documentations.
+- Attended weekly meeting. 
   
  
