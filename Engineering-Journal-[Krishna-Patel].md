@@ -145,3 +145,4 @@
 
 4/12/2021:
 * Put finishing touches on the SDS and SRS including the system architecture diagrams and internal communications figures it's just missing some hardware requirements which I spoke to my group about and they will add to it before turning it in tomorrow.  
+* I think I got the return value of doa (direction of arrival) to the GUI file. Asked Ryan what his test angle was to confirm the code I've written is getting the correct value. 
