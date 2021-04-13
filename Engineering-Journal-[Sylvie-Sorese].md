@@ -177,3 +177,8 @@
 
 04/08
 * Started on DC circuit design for powering switches for testing. 
+
+04/13
+* Continued design for DC circuits to power switches for testing. 
+* Updated the final version of the SDS. 
+* Updated the final version of the SRS. 
