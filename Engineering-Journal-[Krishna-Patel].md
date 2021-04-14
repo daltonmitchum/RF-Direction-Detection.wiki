@@ -151,3 +151,7 @@
 4/13/2021:
 * Uploaded the final versions on the SDS and SRS.
 * Will implement a while loop into the GUI file to initiate the DirectionCalcuation file. Which will return doa to the GUI file and display the direction or vice versa. 
+
+4/14/2021:
+* Worked on trying to get the python files to run simultaneously, or even combine the code together. If we want to keep the files separate then we need to use multiprocessing something I've never done before.
+
