@@ -153,5 +153,11 @@
 * Will implement a while loop into the GUI file to initiate the DirectionCalcuation file. Which will return doa to the GUI file and display the direction or vice versa. 
 
 4/14/2021:
-* Worked on trying to get the python files to run simultaneously, or even combine the code together. If we want to keep the files separate then we need to use multiprocessing something I've never done before.
+* Worked on trying to get the python files to run simultaneously, or even combine the code together. Got the direction calculation file working with the python GUI file by importing the functions.
+* Updated Test Plan with new requirements that the SRS was updated with. 
+* Met up with Ryan and Robert and discussed what the next steps will be to finish up the software side of the system.
+* Robert and I will know work on the process and of transferring data from one file to another. Basically, we will sample the data continuously from the SDR while the antennas are being switched. The data will be stored in 8 arrays, one for each antenna, and then convert the binary into floating-point numbers. Take the average of each array and those will be the 8 gains for the corresponding antenna. The rest is done already which is reading the file and calculating the direction of Arrival
+
+4/15/2021:
+* Change my conversion file slightly to fit what we need now. Basically changing the complex 1D array into a floating-point 1D array. 
 
