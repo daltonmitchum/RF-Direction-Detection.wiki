@@ -203,4 +203,7 @@
 - Made final additions to documentations.
 - Attended weekly meeting. 
   
+**Apr 14th, 2021**
+- Met with team and discussed software changes and final construction of software pieces. 
+- Discussed organization of software and execution order of our separate software pieces.
  
