@@ -161,3 +161,7 @@
 4/15/2021:
 * Change my conversion file slightly to fit what we need now. Basically changing the complex 1D array into a floating-point 1D array. 
 
+4/19/2021:
+* Updated all the tables and requirements in the Test Plan. Test Plan is ready to be submitted tomorrow. 
+* Met up with Robert to work on all the Python code and combine it all together. 
+
