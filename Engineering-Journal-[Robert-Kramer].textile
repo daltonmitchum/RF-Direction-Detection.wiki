@@ -101,3 +101,9 @@
 -Met with Ryan and Krishna 
 -Krishna and I will continue combining all the code
 -Essentially need to take binary data from GNU radio, convert to a file, take that data and put it into 8 separate arrays (one for each antenna) in Python, get the average, and then do the direction calculations with those points then upload to GUI
+
+4/19/21
+-Met with Krishna to work on code
+-have figured out how to piece it together
+-Won't be able to run it without actual data from the GNU radio/antennas
+-Still don't have a way to get data from the GNU without turning it off and on which will have to happen manually
