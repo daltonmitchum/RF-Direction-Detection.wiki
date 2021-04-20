@@ -104,7 +104,7 @@
 
 4/19/21
 -Met with Krishna to work on code
--have figured out how to piece it together
+-have put most of it together
 -Won't be able to run it without actual data from the GNU radio/antennas
 -Still don't have a way to get data from the GNU without turning it off and on which will have to happen manually for now
 -Should hopefully work otherwise once we connect it to the Pi and antennas
