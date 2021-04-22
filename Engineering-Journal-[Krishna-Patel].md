@@ -165,3 +165,6 @@
 * Updated all the tables and requirements in the Test Plan. Test Plan is ready to be submitted tomorrow. 
 * Met up with Robert to work on all the Python code and combine it all together we have something that might work but have no way of testing it right now. Also will send him my python files that are separate but need to be uploaded to the Raspberry Pi. 
 
+4/22/2021:
+* Uploaded all the python code I had onto GitHub. 
+
