@@ -182,3 +182,7 @@
 * Continued design for DC circuits to power switches for testing. 
 * Updated the final version of the SDS. 
 * Updated the final version of the SRS. 
+
+04/21
+* Coordinating with Blake at the MicaPlex a good time to test the boards. 
+* Set up final demo presentation. 
