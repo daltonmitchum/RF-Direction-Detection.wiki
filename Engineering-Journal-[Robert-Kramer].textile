@@ -108,3 +108,14 @@
 -Won't be able to run it without actual data from the GNU radio/antennas
 -Still don't have a way to get data from the GNU without turning it off and on which will have to happen manually for now
 -Should hopefully work otherwise once we connect it to the Pi and antennas
+
+4/27/21
+-Incorporated Krishna's conversion code into main code
+-Uploaded to Github repository
+-Still untested since no way to get data
+
+4/28/21
+-Working on presentation for Final Demo
+
+4/29/21
+-Final demo
