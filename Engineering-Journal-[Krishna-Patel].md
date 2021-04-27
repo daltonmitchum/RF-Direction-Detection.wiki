@@ -168,3 +168,11 @@
 4/22/2021:
 * Uploaded all the python code I had onto GitHub. 
 
+4/27/2021:
+* Created slides for the presentation on Thursday.
+
+4/28/2021:
+* Team meeting discussing what will be presented in what order.
+
+4/29/2021:
+* Final presentation day. 
