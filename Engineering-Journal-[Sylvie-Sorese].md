@@ -186,3 +186,12 @@
 04/21
 * Coordinating with Blake at the MicaPlex a good time to test the boards. 
 * Set up final demo presentation. 
+
+04/27
+* Met with Blake (research grad student) in the Micaplex to test the SPDT PCB.
+* Tested the board using a VNA (to view the S-Parameters) and power supply. Initially, incorrect response was found.
+* Remounted SPDT switch on board due to initial error with SPDT PCB. 
+* Retested and same error was occurring. 
+
+04/28
+* Worked on Final Demo Presentation and updating final Engineering Notebook. 
