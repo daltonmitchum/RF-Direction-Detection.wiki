@@ -207,3 +207,18 @@
 - Met with team and discussed software changes and final construction of software pieces. 
 - Discussed organization of software and execution order of our separate software pieces.
  
+**April 22nd - 26th**
+- Out of town on prior personal engagement.
+
+**April 27th**
+- Hooked up mini circuits RF switch to VNA to get a baseline reading for what we are looking for.
+- Hooked up our designed SPDT switch PCB board to VNA. 
+     - We are able to get a switching signature from RF1 to RF2. However, the through put seems to be quite lossy. 
+     - We believe that the design of the switch is exhibiting a coupling characteristic which is effecting that matching of the lines.
+
+**April 28th**
+- Prepared slides for the Final Demo.
+- Put together a video showcase of some of the more visual RF subsystems that we have accomplished and running. 
+
+**April 29th**
+- Presented Final Demo.
